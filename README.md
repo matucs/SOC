@@ -85,7 +85,7 @@ src/
 | Hook | Responsibility |
 |---|---|
 | `useDataGrid` | Sort, filter, pagination, column visibility |
-| `useTimeline` / `useTimelineKeyboard` | Day grouping, roving focus, SR announcements |
+| `useTimelineFocus` | Roving focus (imperative, no re-renders on arrow keys), SR announcements |
 | `useEventForm` | Validation, dirty tracking, field focus on error |
 | `useSimulatedEventFeed` | Periodic random event injection |
 
